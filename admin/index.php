@@ -1,0 +1,1 @@
+<?php session_start();?><h1>Dashboard Admin</h1><ul><li><a href='hadiah.php'>Hadiah</a></li><li><a href='voucher.php'>Voucher</a></li><li><a href='history.php'>History</a></li></ul>

@@ -1,0 +1,1 @@
+<?php session_start(); define('API_URL','YOUR_GOOGLE_APPS_SCRIPT_URL');?>
